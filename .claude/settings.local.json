@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "WebFetch(domain:github.com)",
+      "Bash(uvx:*)",
+      "Bash(cargo init:*)",
+      "Bash(export PATH=\"$HOME/.cargo/bin:$PATH\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
